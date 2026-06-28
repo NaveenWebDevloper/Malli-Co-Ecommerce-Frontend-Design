@@ -11,16 +11,16 @@ export const Hero: React.FC = () => {
       alt: "Linen rack selection"
     },
     {
-      src: "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?q=80&w=400",
-      alt: "Beige overcoat detail"
+      src: "https://images.unsplash.com/photo-1617137968427-85924c800a22?q=80&w=400",
+      alt: "Men corduroy styling"
     },
     {
       src: "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=400",
       alt: "Navy cashmere knitwear"
     },
     {
-      src: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=400",
-      alt: "Terracotta wrap model"
+      src: "https://images.unsplash.com/photo-1519457431-44ccd64a579b?q=80&w=400",
+      alt: "Kids organic playwear"
     }
   ];
 

@@ -1,6 +1,5 @@
-import React, { useRef } from 'react';
+import React from 'react';
 import { useShop } from '../context/ShopContext';
-import { ArrowLeft, ArrowRight } from '@phosphor-icons/react';
 
 interface CategoryItem {
   name: string;
@@ -11,26 +10,13 @@ interface CategoryItem {
 
 export const TopCategories: React.FC = () => {
   const { setActiveFilters, setCurrentPage } = useShop();
-  const sliderRef = useRef<HTMLDivElement>(null);
 
   const categories: CategoryItem[] = [
     {
-      name: "Women",
-      count: "12+ Collections",
-      slug: "women",
-      image: "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=500"
-    },
-    {
-      name: "Saree",
-      count: "5+ Collections",
-      slug: "women", // sarees are listed under women in our dataset subcategory
-      image: "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=500"
-    },
-    {
-      name: "Jackets",
-      count: "6+ Collections",
-      slug: "women",
-      image: "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?q=80&w=500"
+      name: "Men's Tailoring",
+      count: "8+ Collections",
+      slug: "men",
+      image: "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=500"
     },
     {
       name: "Kids Wear",
@@ -39,16 +25,6 @@ export const TopCategories: React.FC = () => {
       image: "https://images.unsplash.com/photo-1519457431-44ccd64a579b?q=80&w=500"
     }
   ];
-
-  const handleScroll = (direction: 'left' | 'right') => {
-    if (sliderRef.current) {
-      const scrollAmount = 300;
-      sliderRef.current.scrollBy({
-        left: direction === 'left' ? -scrollAmount : scrollAmount,
-        behavior: 'smooth'
-      });
-    }
-  };
 
   const handleCategoryClick = (slug: string) => {
     setActiveFilters((prev) => ({
@@ -63,42 +39,25 @@ export const TopCategories: React.FC = () => {
     <section className="py-16 bg-white border-b border-border-warm">
       <div className="mx-auto max-w-[1200px] px-4">
         {/* Header Block */}
-        <div className="flex items-center justify-between mb-10">
-          <h2 className="text-2xl sm:text-3xl font-bold uppercase font-serif text-neutral-dark tracking-tight">
+        <div className="text-center mb-12">
+          <h2 className="text-2xl sm:text-3xl font-bold uppercase font-serif text-neutral-dark tracking-tight mb-2">
             Top Categories
           </h2>
-          {/* Navigation Arrows */}
-          <div className="flex items-center gap-2">
-            <button
-              onClick={() => handleScroll('left')}
-              className="p-3.5 rounded-full border border-border-warm text-neutral-dark hover:bg-secondary active:scale-95 transition-all"
-              aria-label="Scroll left"
-            >
-              <ArrowLeft size={16} weight="bold" />
-            </button>
-            <button
-              onClick={() => handleScroll('right')}
-              className="p-3.5 rounded-full border border-border-warm text-neutral-dark hover:bg-secondary active:scale-95 transition-all"
-              aria-label="Scroll right"
-            >
-              <ArrowRight size={16} weight="bold" />
-            </button>
-          </div>
+          <p className="text-xs text-neutral-muted font-light tracking-wide uppercase">
+            Curated fabrics tailored for gentlemen and children
+          </p>
         </div>
 
-        {/* Horizontal Slider Wrapper */}
-        <div
-          ref={sliderRef}
-          className="flex gap-6 overflow-x-auto no-scrollbar scroll-smooth pb-4 px-2"
-        >
+        {/* Centered Large Oval Row */}
+        <div className="flex flex-wrap justify-center gap-10 md:gap-16 mt-8">
           {categories.map((cat, idx) => (
             <button
               key={idx}
               onClick={() => handleCategoryClick(cat.slug)}
-              className="flex-shrink-0 w-[200px] text-center group cursor-pointer"
+              className="w-[240px] sm:w-[280px] text-center group cursor-pointer focus:outline-none"
             >
               {/* Oval Image Frame */}
-              <div className="category-oval relative border border-border-warm shadow-sm hover:shadow-md transition-shadow duration-300">
+              <div className="category-oval relative border border-border-warm shadow-sm hover:shadow-warm transition-shadow duration-300">
                 <img
                   src={cat.image}
                   alt={cat.name}
@@ -107,8 +66,8 @@ export const TopCategories: React.FC = () => {
                 />
                 
                 {/* Float Badge Box inside the bottom part of the oval */}
-                <div className="absolute bottom-6 left-1/2 -translate-x-1/2 w-[85%] bg-white/95 backdrop-blur-sm py-2 px-3 rounded-full border border-border-warm shadow-md text-center">
-                  <h3 className="font-serif text-xs font-bold uppercase text-neutral-dark tracking-wider">
+                <div className="absolute bottom-8 left-1/2 -translate-x-1/2 w-[85%] bg-white/95 backdrop-blur-sm py-3 px-4 rounded-full border border-border-warm shadow-md text-center">
+                  <h3 className="font-serif text-xs sm:text-sm font-bold uppercase text-neutral-dark tracking-wider">
                     {cat.name}
                   </h3>
                   <p className="font-mono text-[9px] text-neutral-muted mt-0.5 font-semibold">

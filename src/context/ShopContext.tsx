@@ -51,7 +51,7 @@ interface ShopContextType {
 const defaultFilters: FilterState = {
   categories: [],
   subcategories: [],
-  priceRange: [0, 800],
+  priceRange: [0, 3000],
   sort: 'featured',
 };
 
@@ -160,7 +160,7 @@ export const ShopProvider: React.FC<{ children: React.ReactNode }> = ({ children
     }
   }
 
-  const shippingEstimate = cartSubtotal > 150 || cartSubtotal === 0 ? 0 : 15;
+  const shippingEstimate = cartSubtotal > 1500 || cartSubtotal === 0 ? 0 : 150;
   const cartTotal = Math.max(0, cartSubtotal - discount + shippingEstimate);
 
   return (

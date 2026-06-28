@@ -115,7 +115,7 @@ export const Header: React.FC = () => {
                   onMouseLeave={() => setIsCategoriesDropdownOpen(false)}
                   className="absolute left-0 mt-2 w-48 bg-white border border-border-warm shadow-lg py-2 flex flex-col z-50 text-left"
                 >
-                  {['women', 'kids'].map((cat) => (
+                  {['men', 'kids'].map((cat) => (
                     <button
                       key={cat}
                       onClick={() => selectCategory(cat)}
@@ -244,7 +244,7 @@ export const Header: React.FC = () => {
             <div className="flex flex-col gap-2">
               <span className="text-xs uppercase tracking-wider text-neutral-muted">Shop Categories</span>
               <div className="grid grid-cols-2 gap-2 pl-2">
-                {['women', 'kids'].map((cat) => (
+                {['men', 'kids'].map((cat) => (
                   <button
                     key={cat}
                     onClick={() => selectCategory(cat)}

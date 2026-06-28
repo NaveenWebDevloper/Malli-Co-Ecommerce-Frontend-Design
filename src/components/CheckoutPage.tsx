@@ -384,7 +384,7 @@ export const CheckoutPage: React.FC = () => {
               >
                 <span>Authorize &amp; Complete Order</span>
                 <span>&middot;</span>
-                <span className="font-mono">${cartTotal}</span>
+                <span className="font-mono">₹{cartTotal}</span>
               </button>
               
               {/* Trust Badges row directly beneath checkout button */}
@@ -429,7 +429,7 @@ export const CheckoutPage: React.FC = () => {
                     <p className="text-neutral-muted/70 font-mono mt-1 font-semibold">Qty {item.quantity}</p>
                   </div>
                   <div className="text-right text-xs font-mono font-bold text-neutral-dark">
-                    <span>${item.product.price * item.quantity}</span>
+                    <span>₹{item.product.price * item.quantity}</span>
                   </div>
                 </div>
               ))}
@@ -439,20 +439,20 @@ export const CheckoutPage: React.FC = () => {
             <div className="border-t border-border-warm pt-4 space-y-2 text-xs text-neutral-dark">
               <div className="flex justify-between font-light">
                 <span className="text-neutral-muted">Subtotal</span>
-                <span className="font-mono font-semibold">${cartSubtotal}</span>
+                <span className="font-mono font-semibold">₹{cartSubtotal}</span>
               </div>
               
               {isPromoApplied && (
                 <div className="flex justify-between text-success">
                   <span className="font-light">Promo Discount ({promoCode})</span>
-                  <span className="font-mono font-semibold">-${discount}</span>
+                  <span className="font-mono font-semibold">-₹{discount}</span>
                 </div>
               )}
 
               <div className="flex justify-between font-light">
                 <span className="text-neutral-muted">Shipping</span>
                 <span className="font-mono font-semibold">
-                  {shippingEstimate === 0 ? 'FREE' : `$${shippingEstimate}`}
+                  {shippingEstimate === 0 ? 'FREE' : `₹${shippingEstimate}`}
                 </span>
               </div>
             </div>
@@ -460,7 +460,7 @@ export const CheckoutPage: React.FC = () => {
             {/* Final Total */}
             <div className="border-t border-border-warm pt-4 flex justify-between items-baseline">
               <span className="font-serif font-bold text-sm uppercase tracking-wider text-neutral-dark">Total</span>
-              <span className="font-mono text-lg font-bold text-accent">${cartTotal}</span>
+              <span className="font-mono text-lg font-bold text-accent">₹{cartTotal}</span>
             </div>
           </aside>
 

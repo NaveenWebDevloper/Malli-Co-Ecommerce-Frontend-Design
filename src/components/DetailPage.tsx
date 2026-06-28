@@ -114,11 +114,11 @@ export const DetailPage: React.FC = () => {
 
             {/* Price (JetBrains Mono) */}
             <div className="flex items-center gap-3 font-mono text-xl font-semibold text-accent mb-6">
-              <span>${selectedProduct.price}</span>
+              <span>₹{selectedProduct.price}</span>
               {selectedProduct.originalPrice && (
                 <>
                   <span className="line-through text-neutral-muted/50 text-base font-normal">
-                    ${selectedProduct.originalPrice}
+                    ₹{selectedProduct.originalPrice}
                   </span>
                   <span className="text-xs text-terracotta bg-terracotta/5 border border-terracotta/10 px-2 py-0.5 rounded uppercase font-bold tracking-wider">
                     Save {Math.round(((selectedProduct.originalPrice - selectedProduct.price) / selectedProduct.originalPrice) * 100)}%
@@ -210,7 +210,7 @@ export const DetailPage: React.FC = () => {
                 >
                   <span>Add To Cart</span>
                   <span>&middot;</span>
-                  <span className="font-mono font-bold">${selectedProduct.price * quantity}</span>
+                  <span className="font-mono font-bold">₹{selectedProduct.price * quantity}</span>
                 </button>
 
                 {/* Wishlist toggle */}
@@ -273,7 +273,7 @@ export const DetailPage: React.FC = () => {
                   }`}
                 >
                   <p className="text-xs text-neutral-muted font-light leading-relaxed">
-                    Enjoy complimentary ground shipping on all orders over $150. Shipping methods, transit dates, and custom taxes are estimated at checkout. <br /><br />
+                    Enjoy complimentary ground shipping on all orders over ₹1500. Shipping methods, transit dates, and custom taxes are estimated at checkout. <br /><br />
                     Returns are accepted within 30 days of shipment receipt, provided labels remain attached and items are unworn and unwashed.
                   </p>
                 </div>

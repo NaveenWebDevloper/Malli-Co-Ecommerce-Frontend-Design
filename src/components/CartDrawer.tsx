@@ -158,7 +158,7 @@ export const CartDrawer: React.FC = () => {
                   {/* Item Price */}
                   <div className="text-right">
                     <span className="font-mono text-sm font-semibold text-neutral-dark">
-                      ${item.product.price * item.quantity}
+                      ₹{item.product.price * item.quantity}
                     </span>
                   </div>
                 </div>
@@ -206,27 +206,27 @@ export const CartDrawer: React.FC = () => {
             <div className="space-y-2 border-b border-border-warm pb-4 text-sm text-neutral-dark">
               <div className="flex justify-between">
                 <span className="font-light text-neutral-muted">Subtotal</span>
-                <span className="font-mono font-semibold">${cartSubtotal}</span>
+                <span className="font-mono font-semibold">₹{cartSubtotal}</span>
               </div>
               
               {isPromoApplied && (
                 <div className="flex justify-between text-success">
                   <span className="font-light">Discount ({promoCode === 'MALLI30' ? '30%' : '10%'})</span>
-                  <span className="font-mono font-semibold">-${discount}</span>
+                  <span className="font-mono font-semibold">-₹{discount}</span>
                 </div>
               )}
 
               <div className="flex justify-between">
                 <span className="font-light text-neutral-muted">Shipping</span>
                 <span className="font-mono font-semibold">
-                  {shippingEstimate === 0 ? 'FREE' : `$${shippingEstimate}`}
+                  {shippingEstimate === 0 ? 'FREE' : `₹${shippingEstimate}`}
                 </span>
               </div>
             </div>
 
             <div className="flex justify-between items-baseline">
               <span className="font-serif font-bold text-base text-neutral-dark uppercase tracking-wider">Total</span>
-              <span className="font-mono text-lg font-bold text-accent">${cartTotal}</span>
+              <span className="font-mono text-lg font-bold text-accent">₹{cartTotal}</span>
             </div>
 
             {/* Primary Action Button */}

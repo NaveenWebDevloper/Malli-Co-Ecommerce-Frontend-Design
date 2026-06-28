@@ -52,7 +52,7 @@ export const Footer: React.FC = () => {
               Shop
             </h4>
             <ul className="space-y-2 text-xs text-neutral-muted font-light">
-              <li><button onClick={() => handleCategoryNav('women')} className="hover:text-accent hover:underline transition-colors">Women's Collection</button></li>
+              <li><button onClick={() => handleCategoryNav('men')} className="hover:text-accent hover:underline transition-colors">Men's Tailoring</button></li>
               <li><button onClick={() => handleCategoryNav('kids')} className="hover:text-accent hover:underline transition-colors">Kids Wear</button></li>
             </ul>
           </div>

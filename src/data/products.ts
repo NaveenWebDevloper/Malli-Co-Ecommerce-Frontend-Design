@@ -5,7 +5,7 @@ export interface Product {
   originalPrice?: number;
   rating: number;
   reviewsCount: number;
-  category: 'women' | 'men' | 'kids' | 'accessories' | 'skincare';
+  category: 'men' | 'kids';
   subcategory: string;
   images: string[];
   description: string;
@@ -17,496 +17,392 @@ export interface Product {
   tag?: string;
 }
 
-const allProducts: Product[] = [
-  {
-    id: "w1",
-    name: "Sienna Linen Wrap Dress",
-    price: 340,
-    originalPrice: 425,
-    rating: 4.9,
-    reviewsCount: 38,
-    category: "women",
-    subcategory: "Dresses",
-    images: [
-      "https://images.unsplash.com/photo-1595777457583-95e059d581b8?q=80&w=800",
-      "https://images.unsplash.com/photo-1572804013309-59a88b7e92f1?q=80&w=800",
-      "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800"
-    ],
-    description: "Crafted from 100% Belgian flax linen, this wrap dress embodies effortless summer elegance. The dress features a deep V-neckline, self-tie waist, and a fluid, sweeping silhouette that shifts beautifully as you move. Garment-washed for exquisite softness and a lived-in texture.",
-    features: [
-      "100% Belgian flax linen",
-      "Adjustable wrap waist tie closure",
-      "Concealed side-seam pockets",
-      "Breathable, lightweight construction",
-      "Ethically milled and tailored in Portugal"
-    ],
-    sizes: ["XS", "S", "M", "L"],
-    colors: ["Terracotta", "Oatmeal", "Charcoal"],
-    inStock: true,
-    trending: true,
-    tag: "Trending"
-  },
-  {
-    id: "w2",
-    name: "Classic Saree in Crimson Silk",
-    price: 580,
-    rating: 5.0,
-    reviewsCount: 19,
-    category: "women",
-    subcategory: "Saree",
-    images: [
-      "https://images.unsplash.com/photo-1610030469983-98e550d6193c?q=80&w=800",
-      "https://images.unsplash.com/photo-1583391733956-3750e0ff4e8b?q=80&w=800"
-    ],
-    description: "A breathtaking tribute to heritage craft, woven entirely from pure mulberry silk. Featuring intricate zari borders in burnished gold threads, this saree draped like liquid gold. A timeless heirloom designed to transition through generations with grace.",
-    features: [
-      "100% Pure mulberry silk",
-      "Hand-woven zari borders in metallic gold",
-      "Includes matching unstitched blouse fabric",
-      "Dry clean only",
-      "Woven by master artisans in Varanasi"
-    ],
-    sizes: ["One Size"],
-    colors: ["Crimson Red", "Royal Blue"],
-    inStock: true,
-    trending: true,
-    tag: "Exclusive"
-  },
-  {
-    id: "w3",
-    name: "Classic Double-Breasted Wool Trench",
-    price: 495,
-    originalPrice: 650,
-    rating: 4.8,
-    reviewsCount: 42,
-    category: "women",
-    subcategory: "Jackets",
-    images: [
-      "https://images.unsplash.com/photo-1548624313-0396c75e4b1a?q=80&w=800",
-      "https://images.unsplash.com/photo-1591047139829-d91aecb6caea?q=80&w=800"
-    ],
-    description: "A sharp, double-breasted trench coat tailored in a premium virgin wool blend. Structurally designed with crisp shoulder epaulets, double gun flaps, and a removable self-belt to cinch the waist. A luxurious shield against cold autumn breezes.",
-    features: [
-      "75% Virgin Wool, 25% Polyamide",
-      "Double-breasted button front closures",
-      "Removable belt with leather-covered buckle",
-      "Full interior lining in signature jacquard",
-      "Storm shield flap at upper back"
-    ],
-    sizes: ["S", "M", "L", "XL"],
-    colors: ["Camel", "Warm Beige", "Midnight Black"],
-    inStock: true,
-    tag: "Sale"
-  },
-  {
-    id: "w4",
-    name: "Boyfriend Denim Jacket",
-    price: 180,
-    rating: 4.7,
-    reviewsCount: 65,
-    category: "women",
-    subcategory: "Denim",
-    images: [
-      "https://images.unsplash.com/photo-1611224885990-ab7363d1f2a9?q=80&w=800"
-    ],
-    description: "An oversized, drop-shoulder denim jacket built from rigid organic cotton denim. Features subtle abrasion details along the collar and cuffs, vintage metal shanks, and deep side welt pockets. Perfectly oversized for layering over chunky knits.",
-    features: [
-      "100% Organic cotton rigid denim",
-      "Oversized boyfriend fit with dropped shoulders",
-      "Branded copper-tone shank buttons",
-      "Dual chest button pockets and side welt pockets",
-      "Made using water-saving wash techniques"
-    ],
-    sizes: ["XS", "S", "M", "L"],
-    colors: ["Vintage Wash", "Light Indigo"],
-    inStock: true
-  },
+export const products: Product[] = [
   {
     id: "m1",
-    name: "Wool Tailored Blazer",
-    price: 520,
+    name: "Premium Straight Fit Baggy Jeans",
+    price: 1890,
+    originalPrice: 2490,
     rating: 4.9,
-    reviewsCount: 24,
+    reviewsCount: 142,
     category: "men",
-    subcategory: "Suits",
+    subcategory: "Jeans",
     images: [
-      "https://images.unsplash.com/photo-1507679799987-c73779587ccf?q=80&w=800",
-      "https://images.unsplash.com/photo-1594938298603-c8148c4dae35?q=80&w=800"
+      "https://images.unsplash.com/photo-1542272604-787c3835535d?q=80&w=800"
     ],
-    description: "A slim-fitting, single-breasted blazer constructed from luxurious Italian wool-silk blend. Structured soft shoulders provide a modern, relaxed tailored drape suitable for both creative settings and formal boards. Fully lined for seamless layering.",
+    description: "Premium straight-fit baggy jeans by Bottom Line. Crafted from Aravind Mills premium 3/1 denim fabric. Provides a relaxed, modern slouchy drape that pairs perfectly with casual wear.",
     features: [
-      "85% Merino Wool, 15% Mulberry Silk",
-      "Slim, unstructured modern silhouette",
-      "Notch lapels and double rear vent",
-      "Genuine horn buttons",
-      "Fabric woven by Vitale Barberis Canonico in Italy"
+      "Brand: Bottom Line",
+      "Fabric: Aravind Mills Premium 3/1 Denim Fabric",
+      "Fit: Straight Fit Baggy",
+      "Colours: 08 available options",
+      "Sizes: 30 : 32 : 34 : 36 : 38"
     ],
-    sizes: ["38R", "40R", "42R", "44R"],
-    colors: ["Burgundy", "Forest Green", "Classic Navy"],
+    sizes: ["30", "32", "34", "36", "38"],
+    colors: ["Classic Blue", "Light Wash", "Dark Denim", "Charcoal Black"],
     inStock: true,
     trending: true,
     tag: "Trending"
   },
   {
     id: "m2",
-    name: "Classic Cashmere Knit Sweater",
-    price: 280,
-    originalPrice: 350,
-    rating: 5.0,
-    reviewsCount: 31,
+    name: "Arvind Mills Twill Brushed Checked Shirt",
+    price: 1490,
+    originalPrice: 1990,
+    rating: 4.8,
+    reviewsCount: 96,
     category: "men",
-    subcategory: "Knitwear",
+    subcategory: "Shirts",
     images: [
-      "https://images.unsplash.com/photo-1620799140408-edc6dcb6d633?q=80&w=800",
-      "https://images.unsplash.com/photo-1614975058789-41316d0e2e9c?q=80&w=800"
+      "https://images.unsplash.com/photo-1598033129183-c4f50c736f10?q=80&w=800"
     ],
-    description: "Spun from exceptionally soft Grade-A cashmere sourced from Inner Mongolia, this mid-weight crewneck sweater represents the pinnacle of knitwear. It offers outstanding insulation and supreme comfort. Features ribbed crew collar, cuffs, and hem.",
+    description: "Premium twill brushed checked shirt by Fire Gun. Tailored from Arvind Mills premium twill brushed cotton checked fabric. Extremely soft, breathable, and designed for comfortable daily wear.",
     features: [
-      "100% Grade-A cashmere",
-      "12-gauge knit for excellent weight and warmth",
-      "Ribbed neck, cuffs, and hem detailing",
-      "Highly pill-resistant fibers",
-      "Hand wash cold, dry flat"
+      "Brand: Fire Gun",
+      "Fabric: Arvind Mills Premium Twill Brushed Cotton Checks Fabric",
+      "Colours: 20 option varieties",
+      "Sizes: M : L : XL",
+      "Fit: Relaxed modern casual fit"
     ],
-    sizes: ["S", "M", "L", "XL", "XXL"],
-    colors: ["Heather Gray", "Off-White", "Camel"],
+    sizes: ["M", "L", "XL"],
+    colors: ["Red Checked", "Green Checked", "Blue Checked", "Brown Checked"],
     inStock: true,
-    tag: "Sale"
+    trending: true,
+    tag: "Trending"
   },
   {
     id: "m3",
-    name: "Patina Leather Moto Jacket",
-    price: 680,
-    rating: 4.8,
-    reviewsCount: 15,
+    name: "Premium Linen Cargo Trousers",
+    price: 1990,
+    originalPrice: 2690,
+    rating: 4.9,
+    reviewsCount: 88,
     category: "men",
-    subcategory: "Jackets",
+    subcategory: "Pants",
     images: [
-      "https://images.unsplash.com/photo-1551028719-00167b16eac5?q=80&w=800"
+      "https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?q=80&w=800"
     ],
-    description: "A rugged, classic moto jacket made from full-grain calfskin leather that develops a beautiful individual patina over time. Outfitted with heavy-duty YKK zippers, snap-down collar lapels, and a warm, quilted flannel lining.",
+    description: "Relaxed fit cargo pants with utility pockets by Eethman. Crafted from premium Aravind Mills linen-cotton blended fabric. Features side flap utility pockets and an elastic drawstring waist.",
     features: [
-      "100% Full-grain calfskin leather",
-      "Premium YKK asymmetrical zip closure",
-      "Quilted brushed-flannel lining",
-      "Interior concealed carry pocket",
-      "Articulated shoulders for full range of motion"
+      "Brand: Eethman",
+      "Fabric: Aravind Mills Premium Linen Cotton Fabric",
+      "Fit: Relaxed Fit with Pockets Baggy Pants",
+      "Colours: 09 available colors",
+      "Sizes: 30 : 32 : 34 : 36 : 38"
     ],
-    sizes: ["M", "L", "XL"],
-    colors: ["Patina Brown", "Vintage Black"],
-    inStock: true
+    sizes: ["30", "32", "34", "36", "38"],
+    colors: ["Olive Green", "Beige", "Camel", "Midnight Black"],
+    inStock: true,
+    trending: true,
+    tag: "Daily Wear"
   },
   {
     id: "m4",
-    name: "Japanese Selvedge Denim Jacket",
-    price: 240,
-    rating: 4.9,
-    reviewsCount: 57,
+    name: "Chinese Collar Premium Cotton Shirt",
+    price: 1290,
+    originalPrice: 1690,
+    rating: 4.8,
+    reviewsCount: 74,
     category: "men",
-    subcategory: "Denim",
+    subcategory: "Shirts",
     images: [
-      "https://images.unsplash.com/photo-1576995853123-5a10305d93c0?q=80&w=800"
+      "https://images.unsplash.com/photo-1596755094514-f87e34085b2c?q=80&w=800"
     ],
-    description: "Crafted from 14.5oz raw Japanese selvedge denim woven on traditional toyoda shuttle looms. Features a beautiful indigo shade, classic button-front detailing, and signature red selvedge ID visible inside the front placket.",
+    description: "Premium Chinese collar (mandarin collar) casual shirt by Alien Glow. Tailored from Arvind Mills premium long-staple cotton fabric. Perfect for hot Indian summers.",
     features: [
-      "14.5oz raw Japanese indigo selvedge denim",
-      "Toyoda shuttle loom woven",
-      "Red-line selvedge interior detail",
-      "Reinforced rivet buttons",
-      "Stiff build that breaks in uniquely to your body"
+      "Brand: Alien Glow",
+      "Fabric: Arvind Mills Premium Cotton Fabric",
+      "Style: Chinese Collar Shirts",
+      "Colours: 09 solid choices",
+      "Sizes: M : L : XL"
+    ],
+    sizes: ["M", "L", "XL"],
+    colors: ["White", "Olive", "Mustard Yellow", "Navy Blue"],
+    inStock: true,
+    tag: "Premium"
+  },
+  {
+    id: "m5",
+    name: "Brushed Cotton Half Sleeves Checked Shirt",
+    price: 1190,
+    originalPrice: 1590,
+    rating: 4.7,
+    reviewsCount: 65,
+    category: "men",
+    subcategory: "Shirts",
+    images: [
+      "https://images.unsplash.com/photo-1602810318383-e386cc2a3ccf?q=80&w=800"
+    ],
+    description: "Premium brushed cotton short sleeve checks shirt by Fire Gun. Tailored using high-grade Aravind Mills brushed checked fabric. Features an easy chest pocket and flat collars.",
+    features: [
+      "Brand: Fire Gun (Fiire Gun)",
+      "Fabric: Aravind Mills Premium Brushed Cotton Checks Fabric",
+      "Colours: 12 checked designs",
+      "Sizes: M : L : XL : XXL",
+      "Sleeve: Half Sleeves"
+    ],
+    sizes: ["M", "L", "XL", "XXL"],
+    colors: ["Black-White", "Green-Navy", "Blue-Grey"],
+    inStock: true
+  },
+  {
+    id: "m6",
+    name: "Bottom Line Premium Track Pants",
+    price: 1090,
+    originalPrice: 1490,
+    rating: 4.9,
+    reviewsCount: 112,
+    category: "men",
+    subcategory: "Pants",
+    images: [
+      "https://images.unsplash.com/photo-1551854838-212c50b4c184?q=80&w=800"
+    ],
+    description: "Men's daily-use athletic track pants by Bottom Line. Features a soft elastic waistband, zip pockets, and high-quality combed cotton loops. Ideal for daily workouts or leisure.",
+    features: [
+      "Brand: Bottom Line",
+      "Fabric: Arvind Mills Combed Cotton Fleece",
+      "Pockets: Secure zip side pockets",
+      "Fit: Relaxed drawstring track",
+      "Sizes: S : M : L : XL"
     ],
     sizes: ["S", "M", "L", "XL"],
-    colors: ["Indigo Raw"],
-    inStock: true,
-    tag: "New"
+    colors: ["Charcoal", "Grey Melange", "Navy Blue"],
+    inStock: true
+  },
+  {
+    id: "m7",
+    name: "Bottom Line Casual Chino Shorts",
+    price: 890,
+    originalPrice: 1190,
+    rating: 4.8,
+    reviewsCount: 93,
+    category: "men",
+    subcategory: "Pants",
+    images: [
+      "https://images.unsplash.com/photo-1591195853828-11db59a44f6b?q=80&w=800"
+    ],
+    description: "Everyday casual cotton shorts for men by Bottom Line. Cut from Arvind Mills premium twill brushed cotton. Finished with double back button pockets.",
+    features: [
+      "Brand: Bottom Line",
+      "Fabric: Arvind Premium Cotton Twill",
+      "Length: Standard knee-length shorts",
+      "Sizes: 30 : 32 : 34 : 36 : 38"
+    ],
+    sizes: ["30", "32", "34", "36", "38"],
+    colors: ["Khaki Beige", "Navy Blue", "Olive Green"],
+    inStock: true
+  },
+  {
+    id: "m8",
+    name: "Alien Glow Pima Cotton Basic Tee",
+    price: 690,
+    originalPrice: 990,
+    rating: 4.9,
+    reviewsCount: 84,
+    category: "men",
+    subcategory: "Shirts",
+    images: [
+      "https://images.unsplash.com/photo-1521572267360-ee0c2909d518?q=80&w=800"
+    ],
+    description: "Standard daily crewneck tee by Alien Glow. Spun from premium Indian long-staple cotton fibers. Designed to resist color fading and shrinkage over washes.",
+    features: [
+      "Brand: Alien Glow / Bottom Line",
+      "Fabric: 100% Arvind Premium Pima Cotton",
+      "Stitch: Double needle hem stitching",
+      "Sizes: M : L : XL : XXL"
+    ],
+    sizes: ["M", "L", "XL", "XXL"],
+    colors: ["Off-White", "Jet Black", "Sage Green"],
+    inStock: true
   },
   {
     id: "k1",
-    name: "Merino Wool Kids Knit Set",
-    price: 140,
-    rating: 4.9,
-    reviewsCount: 18,
+    name: "Malli & Co. Original Kids Shorts Set",
+    price: 790,
+    originalPrice: 1190,
+    rating: 5.0,
+    reviewsCount: 68,
     category: "kids",
-    subcategory: "Knitwear",
+    subcategory: "Apparel",
     images: [
-      "https://images.unsplash.com/photo-1519457431-44ccd64a579b?q=80&w=800"
+      "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?q=80&w=800"
     ],
-    description: "An ultra-cozy, hypoallergenic knit sweater and pants set made for active toddlers. Knit from ultra-fine Merino wool that naturally regulates temperature, keeping your little ones snug and sweat-free all day.",
+    description: "A premium floral-print shorts and top play set for children. Highly recommended for daily wear. Made from hypoallergenic organic cotton loops. Proudly designed and tailored in Bachupally.",
     features: [
-      "100% Extra-fine Merino wool",
-      "Hypoallergenic and soft on skin",
-      "Set includes crewneck sweater and pull-on pants",
-      "Elastic waistband with drawcord adjustments",
-      "OEKO-TEX Certified safe from toxic substances"
+      "Brand: Malli & Co. Original",
+      "Fabric: 100% Organic combed cotton",
+      "Sizes: 6-9 months to 36 months mixing size",
+      "Style: Floral girls shorts and tees set",
+      "Highly recommended quality"
     ],
-    sizes: ["2T", "3T", "4T", "5T"],
-    colors: ["Dusty Pink", "Sage Green", "Oatmeal"],
+    sizes: ["6-9M", "12-18M", "18-24M", "36M"],
+    colors: ["Pastel Floral Cream", "Sage Botanical", "Coral Bloom"],
     inStock: true,
     trending: true,
     tag: "Best Seller"
   },
   {
     id: "k2",
-    name: "Linen Kids Overalls",
-    price: 75,
-    rating: 4.6,
-    reviewsCount: 22,
+    name: "Aesthetic Linen Summer Romper",
+    price: 890,
+    originalPrice: 1290,
+    rating: 4.8,
+    reviewsCount: 37,
+    category: "kids",
+    subcategory: "Apparel",
+    images: [
+      "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?q=80&w=800"
+    ],
+    description: "A loose summer romper detailed with coconut shell buttons. Light and airy linen cotton blend allows toddlers to crawl and run comfortably.",
+    features: [
+      "Fabric: 55% Organic Linen, 45% Cotton",
+      "Buttons: Natural coconut shell buttons",
+      "Closures: Bottom snap buttons for diaper changes",
+      "Sizes: 6-12M to 36M"
+    ],
+    sizes: ["6-12M", "12-18M", "18-24M", "36M"],
+    colors: ["Oatmeal", "Terracotta"],
+    inStock: true,
+    trending: true,
+    tag: "Trending"
+  },
+  {
+    id: "k3",
+    name: "Everyday Combed Cotton Playset",
+    price: 990,
+    originalPrice: 1390,
+    rating: 4.9,
+    reviewsCount: 41,
+    category: "kids",
+    subcategory: "Apparel",
+    images: [
+      "https://images.unsplash.com/photo-1519457431-44ccd64a579b?q=80&w=800"
+    ],
+    description: "A cozy daily-use playset featuring knit pullover and shorts. Made from non-toxic natural plant dyes to protect baby's sensitive skin.",
+    features: [
+      "Fabric: 100% Combed organic cotton knit",
+      "Dye: Natural hypoallergenic plant extract dye",
+      "Set: Pullover sweatshirt + matching shorts",
+      "Sizes: 12-18M to 36M"
+    ],
+    sizes: ["12-18M", "18-24M", "36M"],
+    colors: ["Sage Green", "Dusty Coral"],
+    inStock: true
+  },
+  {
+    id: "k4",
+    name: "Kids Linen Dungarees Playset",
+    price: 850,
+    originalPrice: 1190,
+    rating: 4.7,
+    reviewsCount: 29,
     category: "kids",
     subcategory: "Apparel",
     images: [
       "https://images.unsplash.com/photo-1604917621956-10dfa7cce2e7?q=80&w=800"
     ],
-    description: "Adorable, breathable linen dungarees designed for playtime. Features adjustable shoulder straps with coconut shell buttons, side button closures, and roomy patch pockets for storing tiny treasures.",
+    description: "Lightweight linen overalls paired with a soft organic undershirt. Double shoulder snaps allow sizing adjustments as your child grows.",
     features: [
-      "55% Linen, 45% Organic Cotton blend",
-      "Natural coconut shell buttons",
-      "Adjustable straps to accommodate growth spurs",
-      "Unisex fit with roomy legs",
-      "Machine washable, tumble dry low"
+      "Fabric: 60% Linen, 40% Organic cotton",
+      "Adjustable strap snaps",
+      "Chest pocket detail",
+      "Sizes: 6-12M to 36M"
     ],
-    sizes: ["12-18M", "18-24M", "2T", "3T"],
-    colors: ["Beige", "Slate Blue"],
+    sizes: ["6-12M", "12-18M", "18-24M", "36M"],
+    colors: ["Beige Sand", "Slate Blue"],
     inStock: true
   },
   {
-    id: "k3",
-    name: "Organic Cotton Vintage Sundress",
-    price: 85,
-    originalPrice: 110,
-    rating: 4.8,
-    reviewsCount: 14,
+    id: "k5",
+    name: "Organic Terry Hooded Bathrobe",
+    price: 590,
+    originalPrice: 790,
+    rating: 4.9,
+    reviewsCount: 18,
     category: "kids",
     subcategory: "Apparel",
     images: [
-      "https://images.unsplash.com/photo-1503919545889-aef636e10ad4?q=80&w=800"
+      "https://images.unsplash.com/photo-1519238263530-99bdd11df2ea?q=80&w=800"
     ],
-    description: "A sweet vintage-inspired sundress styled with ruffled shoulder straps, delicate smocking across the chest, and an airy tiered skirt. Light and breathable cotton keeps kids cool on warm garden days.",
+    description: "Highly absorbent kids bathrobe complete with bear ears on the hood. Garment-washed cotton terry stays plush and soft wash after wash.",
     features: [
-      "100% GOTS Certified organic cotton voile",
-      "Hand-smocked stretch chest bodice",
-      "Ruffle detailing on crossover shoulder straps",
-      "Inner lining for total coverage",
-      "Subtle botanical print pattern"
+      "Fabric: 100% GOTS organic cotton terry",
+      "Design: Cozy hood with bear ears",
+      "Waist tie with dual side belt loops",
+      "Sizes: 12-18M to 36M"
     ],
-    sizes: ["3T", "4T", "6Y", "8Y"],
-    colors: ["Floral Cream", "Sunny Yellow"],
-    inStock: true,
-    tag: "Sale"
+    sizes: ["12-18M", "18-24M", "36M"],
+    colors: ["Cream White"],
+    inStock: true
   },
   {
-    id: "k4",
-    name: "Kids Shearling Collar Jacket",
-    price: 115,
-    rating: 4.7,
-    reviewsCount: 29,
+    id: "k6",
+    name: "Hand-Knitted Beanie & Booties Set",
+    price: 490,
+    originalPrice: 690,
+    rating: 4.8,
+    reviewsCount: 22,
     category: "kids",
-    subcategory: "Jackets",
+    subcategory: "Apparel",
+    images: [
+      "https://images.unsplash.com/photo-1543332164-6e82f355badc?q=80&w=800"
+    ],
+    description: "Handcrafted winter warming beanie cap and boot socks. Knitted from breathable, non-prickly cotton wool threads.",
+    features: [
+      "Fabric: 70% Organic Cotton, 30% Fine Wool",
+      "Fit: Stretchy hand-knit ribbed cuff",
+      "Booties drawcord ties",
+      "Sizes: 0-6M to 12-18M"
+    ],
+    sizes: ["0-6M", "6-12M", "12-18M"],
+    colors: ["Woodland Rose", "Ocean Mist"],
+    inStock: true
+  },
+  {
+    id: "k7",
+    name: "Kids Daily Wear Summer Shorts Set",
+    price: 690,
+    originalPrice: 990,
+    rating: 4.8,
+    reviewsCount: 31,
+    category: "kids",
+    subcategory: "Apparel",
     images: [
       "https://images.unsplash.com/photo-1622290291468-a28f7a7dc6a8?q=80&w=800"
     ],
-    description: "A durable denim jacket lined with plush faux-shearling around the collar and body. Features easy-snap button closures designed for small hands to close independently.",
+    description: "A comfortable organic cotton knit set. Designed for toddler play, featuring short sleeves and matching elasticated pull-on shorts.",
     features: [
-      "100% Cotton denim shell",
-      "Soft faux-shearling lining for warmth",
-      "Easy-press snap button closures",
-      "Buttoned flap chest pockets",
-      "Ribbed storm cuffs hidden inside sleeves"
+      "Fabric: 100% Combed ring-spun cotton",
+      "Snaps: Shoulder snaps for easy overhead fits",
+      "Pants: Elastic waistband with mock drawcord",
+      "Sizes: 12-18M to 36M"
     ],
-    sizes: ["4T", "6Y", "8Y", "10Y"],
-    colors: ["Classic Blue Denim"],
-    inStock: true
-  },
-  {
-    id: "a1",
-    name: "Tuscan Leather Tote Bag",
-    price: 360,
-    rating: 5.0,
-    reviewsCount: 45,
-    category: "accessories",
-    subcategory: "Bags",
-    images: [
-      "https://images.unsplash.com/photo-1584917865442-de89df76afd3?q=80&w=800"
-    ],
-    description: "Meticulously crafted from full-grain Tuscan vegetable-tanned leather, this spacious tote bag fits a 15\" laptop alongside daily essentials. Develops a highly sought-after honeyed glaze over time.",
-    features: [
-      "100% Tuscan vegetable-tanned leather",
-      "Interior zip pocket and key clip",
-      "Sturdy 10\" shoulder drop leather straps",
-      "Hand-burnished, raw-cut edges",
-      "Handmade in Florence, Italy"
-    ],
-    sizes: ["One Size"],
-    colors: ["Tuscan Tan", "Chestnut Brown", "Ink Black"],
+    sizes: ["12-18M", "18-24M", "36M"],
+    colors: ["Steel Blue", "Mustard Yellow"],
     inStock: true,
-    trending: true,
-    tag: "Artisan"
+    trending: true
   },
   {
-    id: "a2",
-    name: "Suede Cardholder Wallet",
-    price: 85,
-    originalPrice: 110,
-    rating: 4.5,
-    reviewsCount: 68,
-    category: "accessories",
-    subcategory: "Wallets",
-    images: [
-      "https://images.unsplash.com/photo-1627124765135-56c2d829990a?q=80&w=800"
-    ],
-    description: "A slim suede cardholder designed to slide comfortably into front pockets. Features 4 card slots, a central cash pocket, and a beautiful tactile suede exterior with hand-stitched detailing.",
-    features: [
-      "Genuine split suede calf leather",
-      "4 external card slots and 1 central pocket",
-      "RFID blocking protection lining",
-      "Waxed thread hand-stitching",
-      "Dimensions: 4.1\" W x 3.0\" H"
-    ],
-    sizes: ["One Size"],
-    colors: ["Terracotta", "Forest Green", "Navy Suede"],
-    inStock: true,
-    tag: "Sale"
-  },
-  {
-    id: "a3",
-    name: "Editorial Silk Print Scarf",
-    price: 120,
-    rating: 4.8,
-    reviewsCount: 16,
-    category: "accessories",
-    subcategory: "Scarves",
-    images: [
-      "https://images.unsplash.com/photo-1584030373081-f37b7bb4fa8e?q=80&w=800"
-    ],
-    description: "A square silk scarf detailed with abstract, hand-painted watercolor patterns. Woven from lightweight silk twill that adds a luxurious, flowing accent to any outfit, whether tied in hair, around the neck, or to a bag strap.",
-    features: [
-      "100% Silk twill fabric",
-      "Hand-rolled clean finished edges",
-      "Vibrant fade-resistant organic inks",
-      "Dimensions: 35\" x 35\" square",
-      "Made in France"
-    ],
-    sizes: ["One Size"],
-    colors: ["Watercolor Multi"],
-    inStock: true
-  },
-  {
-    id: "a4",
-    name: "Canvas Utility Duffle Bag",
-    price: 195,
+    id: "k8",
+    name: "Toddler Everyday Canvas Sneakers",
+    price: 990,
+    originalPrice: 1290,
     rating: 4.9,
-    reviewsCount: 34,
-    category: "accessories",
-    subcategory: "Bags",
+    reviewsCount: 47,
+    category: "kids",
+    subcategory: "Apparel",
     images: [
-      "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?q=80&w=800"
+      "https://images.unsplash.com/photo-1515621061946-eff1c2a352bd?q=80&w=800"
     ],
-    description: "A heavy-duty 18oz water-resistant cotton canvas duffle bag designed for weekend escapes. Finished with brass hardware, double-stitched leather handle wrap, and an adjustable shoulder strap.",
+    description: "Durable canvas sneakers fitted with easy hook-and-loop velcro straps. Features an anti-skid rubber sole, perfect for active Indian playscapes.",
     features: [
-      "18oz Water-resistant waxed canvas",
-      "Genuine leather accents and strap handles",
-      "Solid brass hardware and dual zipper pulls",
-      "Separate shoe compartment with vent holes",
-      "Meets airline carry-on size regulations"
+      "Upper: Combed double-layer canvas",
+      "Sole: Flexible vulcanized natural rubber",
+      "Closure: Double velcro straps",
+      "Sizes: 5C to 10C"
     ],
-    sizes: ["One Size"],
-    colors: ["Olive Green", "Charcoal Gray"],
-    inStock: true,
-    tag: "Travel"
-  },
-  {
-    id: "s1",
-    name: "Bakuchiol Renewal Serum",
-    price: 95,
-    rating: 4.9,
-    reviewsCount: 78,
-    category: "skincare",
-    subcategory: "Serums",
-    images: [
-      "https://images.unsplash.com/photo-1608248597279-f99d160bfcbc?q=80&w=800"
-    ],
-    description: "A clean, plant-based retinol alternative facial serum. Harnessing 2% Bakuchiol extract to smooth fine lines, fade dark spots, and boost cellular renewal without causing dry patches or redness. Suitable for sensitive skin types.",
-    features: [
-      "2% Pure Bakuchiol plant extract",
-      "Fortified with hydrating Squalane and Rosehip oil",
-      "100% vegan, cruelty-free, and fragrance-free",
-      "Eco-friendly amber glass dropper bottle",
-      "Formulated for all skin types including sensitive"
-    ],
-    sizes: ["30ml"],
-    inStock: true,
-    trending: true,
-    tag: "Best Seller"
-  },
-  {
-    id: "s2",
-    name: "Nourishing Botanical Lip Care Balm",
-    price: 28,
-    rating: 4.7,
-    reviewsCount: 112,
-    category: "skincare",
-    subcategory: "Lip Care",
-    images: [
-      "https://images.unsplash.com/photo-1617897903246-719242758050?q=80&w=800"
-    ],
-    description: "An intensive moisturizing lip balm enriched with organic shea butter, sea buckthorn berry oil, and sweet almond extracts. Provides a protective cushion against dehydration while restoring a soft, natural sheen.",
-    features: [
-      "Organic Shea Butter and Beeswax base",
-      "Infused with Sea Buckthorn and Chamomile extracts",
-      "Protects lips from chapping and environmental stressors",
-      "Subtle sweet vanilla and orange essential oil flavor",
-      "Made in small batches in Oregon"
-    ],
-    sizes: ["15ml"],
-    inStock: true
-  },
-  {
-    id: "s3",
-    name: "Damask Rose Water Face Mist",
-    price: 45,
-    originalPrice: 60,
-    rating: 4.8,
-    reviewsCount: 89,
-    category: "skincare",
-    subcategory: "Mists",
-    images: [
-      "https://images.unsplash.com/photo-1616683693504-3ea7e9ad6fec?q=80&w=800"
-    ],
-    description: "A refreshing, double-distilled face mist made from hand-harvested Damask rose petals. Calms redness, balances oil production, and adds an immediate dewy glow to skin.",
-    features: [
-      "100% Pure hydro-distilled Damask Rose water",
-      "Naturally hydrating, soothing, and anti-inflammatory",
-      "Alcohol-free and preservative-free formulation",
-      "Ultra-fine mist dispenser pump",
-      "Use as toner, makeup setting spray, or mid-day refresher"
-    ],
-    sizes: ["100ml"],
-    inStock: true,
-    tag: "Sale"
-  },
-  {
-    id: "s4",
-    name: "Squalane Nourishing Facial Oil",
-    price: 85,
-    rating: 5.0,
-    reviewsCount: 37,
-    category: "skincare",
-    subcategory: "Face Oils",
-    images: [
-      "https://images.unsplash.com/photo-1601049541289-9b1b7bbbfe19?q=80&w=800"
-    ],
-    description: "A lightweight, fast-absorbing facial oil that provides deep hydration and lock-in moisture. 100% plant-derived squalane acts as a natural sebum-balancer, preventing moisture loss and plumping the skin.",
-    features: [
-      "100% Plant-derived pure Squalane",
-      "Non-comedogenic (won't clog pores)",
-      "Helps repair the skin's moisture barrier",
-      "Absorbs immediately without greasy residue",
-      "Fragrance-free, paraben-free, and sulfate-free"
-    ],
-    sizes: ["50ml"],
+    sizes: ["5C", "6C", "7C", "8C", "9C", "10C"],
+    colors: ["Off-White Canvas", "Rust Red"],
     inStock: true
   }
 ];
-
-export const products: Product[] = allProducts.filter(
-  (p) => p.category !== 'men' && p.category !== 'skincare' && p.category !== 'accessories'
-);

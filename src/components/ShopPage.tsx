@@ -121,7 +121,7 @@ export const ShopPage: React.FC = () => {
           Categories
         </h3>
         <div className="flex flex-col space-y-3">
-          {['women', 'kids'].map((cat) => (
+          {['men', 'kids'].map((cat) => (
             <label key={cat} className="flex items-center gap-3 text-sm text-neutral-muted hover:text-accent cursor-pointer capitalize">
               <input
                 type="checkbox"
@@ -164,14 +164,14 @@ export const ShopPage: React.FC = () => {
         </h3>
         <div className="flex flex-col space-y-3">
           <div className="flex items-center justify-between text-xs font-mono font-semibold">
-            <span>$0</span>
-            <span className="text-accent">${activeFilters.priceRange[1]}</span>
+            <span>₹0</span>
+            <span className="text-accent">₹{activeFilters.priceRange[1]}</span>
           </div>
           <input
             type="range"
             min="0"
-            max="800"
-            step="10"
+            max="3000"
+            step="50"
             value={activeFilters.priceRange[1]}
             onChange={(e) => {
               const val = parseInt(e.target.value, 10);

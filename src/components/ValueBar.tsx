@@ -6,7 +6,7 @@ export const ValueBar: React.FC = () => {
     {
       icon: <Truck size={32} weight="light" className="text-accent" />,
       title: "Fast Delivery",
-      description: "Free on orders over $150"
+      description: "Free on orders over ₹1500"
     },
     {
       icon: <Clock size={32} weight="light" className="text-accent" />,

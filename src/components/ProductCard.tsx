@@ -99,10 +99,10 @@ export const ProductCard: React.FC<ProductCardProps> = ({ product }) => {
 
         {/* Pricing Info (JetBrains Mono) */}
         <div className="flex items-center gap-2 mb-4 font-mono text-sm">
-          <span className="font-semibold text-accent">${product.price}</span>
+          <span className="font-semibold text-accent">₹{product.price}</span>
           {product.originalPrice && (
             <>
-              <span className="line-through text-neutral-muted/50">${product.originalPrice}</span>
+              <span className="line-through text-neutral-muted/50">₹{product.originalPrice}</span>
               <span className="text-[10px] text-terracotta font-semibold">
                 -{Math.round(((product.originalPrice - product.price) / product.originalPrice) * 100)}%
               </span>
